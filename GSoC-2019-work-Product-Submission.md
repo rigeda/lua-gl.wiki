@@ -7,7 +7,7 @@ To create a graphical library possibly using IUP extensible by Lua to allow easy
 
 [Commits link](https://github.com/Deepak123bharat/lua-gl/commits/master)
 
- ### Installing the library using Luarocks. 
+ ## Installing the library using Luarocks. 
 First of all, you should have an IUP and CD library in your local system. 
 
 Download IUP from [link](https://www.tecgraf.puc-rio.br/iup/)
@@ -18,7 +18,7 @@ Install `lua-gl` using luarocks
 
 `luarocks install lua-gl`
 
-### Usage
+## Usage
 Some examples of using the library. Full details can be found in the documentation.
 
 To use the module simply do
