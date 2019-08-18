@@ -35,4 +35,36 @@ cnvobj is an object of the IUP canvas. Canvas can be accessed by cnvobj like `ca
 
 Documentation for the library has been provided [here](#)
 
+## Demo project example
+
+I have built a demo project using the library [here](#)
+
 ## Work Status
+
+### What is done
+
+**Features**
+
+* Provides a canvas of the given window size exposing a canvas area of a given size. 
+* Allows saving drawn shapes in text format. 
+* Allows placement of another saved drawing on the canvas. 
+* Allows enforcing a placement grid so that all drawn objects are snapped to the grid and the desired corner
+* Provides functionality change the grid size.
+* Allows defining ports on a drawing to which connectors can snap
+* Allow grouping a bunch of objects/shapes in a drawing
+* Allow resizing of objects/shapes/images/groups
+
+**Functionality**
+
+* Provide functionality to click and drag any shape and group of shape on the canvas an move it around
+* Provide functionality to just draw connector paths anywhere on the canvas
+* Object click event 
+* Object drag event
+
+### TODO
+
+* Provide functionality to interconnect different object using connector paths using auto-routing and manual routing options.
+* Allow defining keep-out zones in a drawing where connectors cannot cross over.
+* Allows placement of an image on the canvas with custom scaling
+* Allow adding text and associating or connecting it with a shape or a group of shapes
+
