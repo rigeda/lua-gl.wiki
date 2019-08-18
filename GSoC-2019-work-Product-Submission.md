@@ -10,9 +10,9 @@ To create a graphical library possibly using IUP extensible by Lua to allow easy
  ### Installing the library using Luarocks. 
 First of all, you should have an IUP and CD library in your local system. 
 
-Download IUP from [https://www.tecgraf.puc-rio.br/iup/](link)
+Download IUP from [link](https://www.tecgraf.puc-rio.br/iup/)
 
-Download CD from [https://www.tecgraf.puc-rio.br/cd/](link)
+Download CD from [link](https://www.tecgraf.puc-rio.br/cd/)
 
 Install `lua-gl` using luarocks
 
@@ -31,5 +31,8 @@ cnvobj is an object of the IUP canvas. Canvas can be accessed by cnvobj like `ca
 
 <p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage2%20.png"/></p>
 
+## Documentation
+
+Documentation for the library has been provided [here](#)
 
 ## Work Status
