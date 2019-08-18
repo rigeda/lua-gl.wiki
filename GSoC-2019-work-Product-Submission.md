@@ -6,3 +6,21 @@ To create a graphical library possibly using IUP extensible by Lua to allow easy
 [Library link](https://github.com/Deepak123bharat/lua-gl)
 
 [Commits link](https://github.com/Deepak123bharat/lua-gl/commits/master)
+
+ ### Installing the library using Luarocks. 
+`luarocks install lua-gl`
+
+### Usage
+
+To use the module simply do
+<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage.png"/></p>
+
+### Creating a canvas object 
+<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage1.png"/></p>
+
+cnvobj is an object of the IUP canvas. Canvas can be accessed by cnvobj like `canvas = cnvobj.cnv` and we can perform operations on canvas using cnvobj.
+
+<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage2.png"/></p>
+
+
+## Work Status
