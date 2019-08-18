@@ -29,7 +29,7 @@ Creating a canvas object
 
 cnvobj is an object of the IUP canvas. Canvas can be accessed by cnvobj like `canvas = cnvobj.cnv` and we can perform operations on canvas using cnvobj.
 
-<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage2.png"/></p>
+<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage2%20.png"/></p>
 
 
 ## Work Status
