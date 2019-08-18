@@ -49,7 +49,7 @@ I have built a demo project using the library [here](#)
 * Allows saving drawn shapes in text format. 
 * Allows placement of another saved drawing on the canvas. 
 * Allows enforcing a placement grid so that all drawn objects are snapped to the grid and the desired corner
-* Provides functionality change the grid size.
+* Provides functionality to change the grid size.
 * Allows defining ports on a drawing to which connectors can snap
 * Allow grouping a bunch of objects/shapes in a drawing
 * Allow resizing of objects/shapes/images/groups
