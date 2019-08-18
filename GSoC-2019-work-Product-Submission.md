@@ -53,6 +53,8 @@ I have built a demo project using the library [here](#)
 * Allows defining ports on a drawing to which connectors can snap
 * Allow grouping a bunch of objects/shapes in a drawing
 * Allow resizing of objects/shapes/images/groups
+* Provides functionality to handle multiple canvases together.
+* Provides hook functionality.
 
 **Functionality**
 
