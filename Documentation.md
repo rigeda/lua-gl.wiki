@@ -1,0 +1,95 @@
+
+## Table of Contents
+
+* [Getting started](#Getting-started)
+* [Importing the library and creating a canvas object](#Importing-the-library-and-creating-a-canvas-object)
+* [canvas objcect functions](#canvas-objcect-functions)
+    * [drawObj](#drawObj)
+    * [save](#save)
+    * [erase](#erase)
+    * [load](#load)
+    * [whichShape](#whichShape)
+    * [groupShapes](#groupShapes)
+    * [addHook](#addHook)
+    * [addPoar](#addPort)
+## Getting started
+
+First of all, you should have an IUP and CD library on your local system. 
+
+Download IUP from [link](https://www.tecgraf.puc-rio.br/iup/)
+
+Download CD from [link](https://www.tecgraf.puc-rio.br/cd/)
+
+Install `lua-gl` using luarocks
+
+`luarocks install lua-gl`
+
+## Importing the library and creating a canvas object
+
+```lua
+require("iuplua")
+require("iupluaimglib")
+require("iupluaim")
+require("cdlua")
+require("iupluacd")
+require("cdluaim")
+
+LGL = require("lua-gl")
+
+cnvobj = LGL.new{ grid_x = 40, grid_y = 40, width = 600, height = 300, gridVisibility = true}  
+```
+here `new` function takes a table as arguments. The table which contains information about the canvas. The table must contain this five-element grid_x, grid_y, width, height, gridVisibility.
+
+## Canvas object functions
+### drawObj
+
+```lua
+cnvobj:drawObj("LINE")
+```
+drawObj function takes a string as an input. A string can be "LINE", "RECT", "FILLEDRECT", "ELLIPSE", "FILLEDELLIPSE". This function draws Shape according to the input string.
+
+### save 
+```lua
+ local str = cnvobj:save()
+```
+save function return string which contains all information about the shapes which is drawn on the canvas. we can use this string in load function.
+
+### erase
+```lua
+cnvobj:erase()
+```
+using erase function we can clear the canvas or we can erase all shapes which are drawn on the canvas.
+
+### load
+```lua 
+cnvobj:load(str)
+```
+the load function is used to load shapes on the canvas. this function takes one string as an input. the string must contain all the information about the shapes. This string is the same as a string return by `save()` function
+
+### whichShape
+```lua
+cnvobj:whichShape(x,y)
+```
+function whichShape takes two arguments x, y. If the point(x,y) lies on any shape which is drawn on the canvas then this function return ShapeID. ShapeID is unique for every shape. ShapeID is a positive integer.
+
+### groupShapes
+```lua
+cnvobj:grouopShapes({1,2,3}) or cnvobj:groupShapes{1,2,3}
+```
+groupShapes is used to group Shapes. This function takes a table as an input. groupShapes function group all the shape which shapeId is given in the table.
+
+### addHook
+```lua
+cnvobj:addHook("MOUSECLICKPOST", function(x,y,button,status)
+		                    shapeID = cnvobj.whichShape(x,y)
+				    shapeList[#shapeList + 1] = shapeID
+				end
+              )
+```
+addHook takes two arguments first one is string and second is function. first argument `string` is work as a key for a second argument `function`. The first argument `string` can be "MOUSECLICKPOST" or "MOUSECLICKPRE". "MOUSECLICKPREE" value pair function run just before mouse button press or release. "MOUSECLICKPRE" value pair function run at the beginning of the button_cb. value pair function run at the end of button_cb. button_cb is a function which just calls when the button is pressed or released.
+
+### addPort
+```lua
+cnvobj:addPort(x,y,shapeID)
+```
+addPort function takes three arguments as input first and second is x,y and third are shapeID. If the point (x,y) lies on the shape which shapeID is given then this function adds the port else it will not add port.
