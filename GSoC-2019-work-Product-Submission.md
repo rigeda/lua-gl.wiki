@@ -25,7 +25,7 @@ To create a graphical library possibly using IUP extensible by Lua to allow easy
 * Supports multiple canvases.
 
  ## Installing the library using Luarocks. 
-First of all, you should have an IUP and CD library in your local system. 
+First of all, you should have an IUP and CD library on your local system. 
 
 Download IUP from [link](https://www.tecgraf.puc-rio.br/iup/)
 
