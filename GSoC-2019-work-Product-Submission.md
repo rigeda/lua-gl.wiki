@@ -42,10 +42,8 @@ To use the module simply do
 ```lua
 require("iuplua")
 require("iupluaimglib")
-require("iupluaim")
 require("cdlua")
 require("iupluacd")
-require("cdluaim")
 
 LGL = require("lua-gl")
 ```
