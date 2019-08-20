@@ -1,3 +1,16 @@
+# lua-gl
+
+## Table of Contents
+
+* [Overview](#Overview)
+* [Feature](#Feature)
+* [Installing the library using Luarocks](#installing-the-library-using-luarocks)
+* [Usage](#Usage)
+* [Documentation](#documentation)
+* [Demo project example](#Demo-project-example)
+* [Work Status](#work-status)
+    * [What is done](#what-is-done)
+    * [TODO](#todo)
 
 ## Overview
 
@@ -6,6 +19,10 @@ To create a graphical library possibly using IUP extensible by Lua to allow easy
 [Library link](https://github.com/Deepak123bharat/lua-gl)
 
 [Commits link](https://github.com/Deepak123bharat/lua-gl/commits/master)
+
+## Feature
+
+* Supports multiple canvases.
 
  ## Installing the library using Luarocks. 
 First of all, you should have an IUP and CD library in your local system. 
@@ -22,14 +39,39 @@ Install `lua-gl` using luarocks
 Some examples of using the library. Full details can be found in the documentation.
 
 To use the module simply do
-<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage.png"/></p>
+```lua
+require("iuplua")
+require("iupluaimglib")
+require("iupluaim")
+require("cdlua")
+require("iupluacd")
+require("cdluaim")
 
+LGL = require("lua-gl")
+```
 Creating a canvas object 
-<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage1.png"/></p>
+
+```lua
+cnvobj = LGL.new{ grid_x = 40, grid_y = 40, width = 600, height = 300, gridVisibility = true}  
+```
 
 cnvobj is an object of the IUP canvas. Canvas can be accessed by cnvobj like `canvas = cnvobj.cnv` and we can perform operations on canvas using cnvobj.
 
-<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/usage2%20.png"/></p>
+```lua
+dlg = iup.dialog{
+    iup.vbox{
+        iup.label{title = "----------------Canvas1---------------"},
+        cnvobj.cnv,
+    },
+    title="lua-gl",
+}
+dlg:showxy(iup.CENTER, iup.CENTER)
+
+if iup.MainLoopLevel()==0 then
+    iup.MainLoop()
+    iup.Close()
+end
+```
 
 ## Documentation
 
