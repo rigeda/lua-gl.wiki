@@ -105,11 +105,33 @@ addPort function takes three arguments as input first and second is x,y and thir
 ## canvas object member variables
 
 ### width and height
-
+width and height are the positive integers. this is for canvas width and height. width and height will set when we create a canvas object. we can change canvas width and height 
+```lua 
+cnvobj.width = 400
+cnvobj.height = 400
+```
 ### grid_x and grid_y
-
+grid_x and grid_y are positive integers. grid_x is grid size in x-direction and grid_y is grid size in the y-direction. grid_x and grid_y are set when we create a canvas object. we can change grid_x and grid_y 
+```lua
+cnvobj.grid_x = 10
+cnvobj.grid_y = 10
+```
 ### snapGrid
+snapGrid is a boolean variable. snapGrid is used to snap the shape to the grid. by default snapGrid is false but we can change it
+```lua
+cnvobj.snapGrid = true or cnvobj.snapGrid = false
+```
 
 ### gridVisibility
-
+gridVisibility is a boolean variable. this is set as true/false when we create a canvas object. we can change gridVisibility
+```lua
+cnvobj.gridVisibility = true or cnvobj.gridVisibility
+```
 ### drawing
+drawing is a variable which used to store a string. The string can be "START", "STOP", "LOAD", "CLICK", "CONNECTOR".
+when user draw any shape using then `cnvobj:drawObj("LINE") ` then `cnvobj.drawing` will become "START". After drawing a shape `cnvobj.drawing` will become "STOP". when the user uses `cnvobj:load(str)` then `cnvobj.drawing` will become "LOAD". When the user clicks on any shape this will become "CLICK".
+User can draw the connector using this variable. He has to set this variable equal to the "CONNECTOR".
+```lua
+cnvobj.drawing = "CONNECTOR"
+```
+ 
