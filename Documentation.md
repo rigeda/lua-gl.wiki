@@ -37,10 +37,9 @@ Install `lua-gl` using luarocks
 ```lua
 require("iuplua")
 require("iupluaimglib")
-require("iupluaim")
 require("cdlua")
 require("iupluacd")
-require("cdluaim")
+
 
 LGL = require("lua-gl")
 
