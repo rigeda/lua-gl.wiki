@@ -3,7 +3,7 @@
 
 * [Getting started](#Getting-started)
 * [Importing the library and creating a canvas object](#Importing-the-library-and-creating-a-canvas-object)
-* [canvas objcect functions](#canvas-objcect-functions)
+* [canvas object functions](#canvas-object-functions)
     * [drawObj](#drawObj)
     * [save](#save)
     * [erase](#erase)
@@ -12,6 +12,14 @@
     * [groupShapes](#groupShapes)
     * [addHook](#addHook)
     * [addPoat](#addPort)
+* [canvas object member variables](#canvas-object-member-variables)
+    * [width and height](#width-and-height)
+    * [grid_x and grid_y](#grid_x-and-grid_y)
+    * [snapGrid](#snapGrid)
+    * [gridVisibility](#gridVisibility)
+    * [drawing](#drawing)
+    
+
 ## Getting started
 
 First of all, you should have an IUP and CD library on your local system. 
@@ -93,3 +101,15 @@ addHook takes two arguments first one is string and second is function. first ar
 cnvobj:addPort(x,y,shapeID)
 ```
 addPort function takes three arguments as input first and second is x,y and third are shapeID. If the point (x,y) lies on the shape which shapeID is given then this function adds the port else it will not add port.
+
+## canvas object member variables
+
+### width and height
+
+### grid_x and grid_y
+
+### snapGrid
+
+### gridVisibility
+
+### drawing
