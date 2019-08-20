@@ -11,7 +11,7 @@
     * [whichShape](#whichShape)
     * [groupShapes](#groupShapes)
     * [addHook](#addHook)
-    * [addPoar](#addPort)
+    * [addPoat](#addPort)
 ## Getting started
 
 First of all, you should have an IUP and CD library on your local system. 
