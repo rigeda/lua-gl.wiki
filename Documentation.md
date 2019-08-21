@@ -11,7 +11,7 @@
     * [whichShape](#whichShape)
     * [groupShapes](#groupShapes)
     * [addHook](#addHook)
-    * [addPoat](#addPort)
+    * [addPort](#addPort)
 * [canvas object member variables](#canvas-object-member-variables)
     * [width and height](#width-and-height)
     * [grid_x and grid_y](#grid_x-and-grid_y)
