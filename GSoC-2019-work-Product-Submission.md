@@ -73,7 +73,7 @@ end
 
 ## Documentation
 
-Documentation for the library has been provided [here](#)
+Documentation for the library has been provided [here](https://github.com/Deepak123bharat/lua-gl/wiki/Documentation)
 
 ## Demo project example
 
