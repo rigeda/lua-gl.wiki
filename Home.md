@@ -1,4 +1,4 @@
-
+# Documentation
 ## Table of Contents
 
 * [Getting started](#Getting-started)
