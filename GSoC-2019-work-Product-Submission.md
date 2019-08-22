@@ -77,7 +77,7 @@ Documentation for the library has been provided [here](https://github.com/Deepak
 
 ## Demo project example
 
-I have built a demo project using the library to create a circuit diagram editor. Using this user can create a circuit diagram. [Code](https://github.com/Deepak123bharat/lua-gl/blob/master/Demo/DemoProject.lua)
+I have built a demo project using  Lua-GL to create a very crude schematic editor. [Code](https://github.com/Deepak123bharat/lua-gl/blob/master/Demo/DemoProject.lua)
 
 Watch the video for more [link](https://www.youtube.com/watch?v=fkfAgqS21ps&feature=youtu.be)
 <p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/circuit.png"/></p>
