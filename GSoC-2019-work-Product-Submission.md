@@ -79,7 +79,7 @@ Documentation for the library has been provided [here](https://github.com/Deepak
 
 I have built a demo project using  Lua-GL to create a very crude schematic editor. [Code](https://github.com/Deepak123bharat/lua-gl/blob/master/Demo/DemoProject.lua)
 
-Watch the video for more [link](https://www.youtube.com/watch?v=fkfAgqS21ps&feature=youtu.be)
+Watch the video for more [link](https://www.youtube.com/watch?v=6QRvY2zOeWU&feature=youtu.be)
 <p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/circuit.png"/></p>
 
 ## Work Status
