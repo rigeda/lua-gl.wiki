@@ -22,6 +22,7 @@ lua-gl is a graphical library using IUP extensible by Lua to allow easy creation
     * [snapGrid](#snapGrid)
     * [gridVisibility](#gridVisibility)
     * [drawing](#drawing)
+* [Demo project example](#Demo-project-example)
     
 
 ## Getting started
@@ -137,4 +138,9 @@ User can draw the connector using this variable. He has to set this variable equ
 ```lua
 cnvobj.drawing = "CONNECTOR"
 ```
- 
+ ## Demo project example
+
+I have built a demo project using  Lua-GL to create a very crude schematic editor. [Code](https://github.com/Deepak123bharat/lua-gl/blob/master/Demo/DemoProject.lua)
+
+Watch the video for more [link](https://www.youtube.com/watch?v=6QRvY2zOeWU&feature=youtu.be)
+<p align="center"><img src="https://github.com/Deepak123bharat/dsr/blob/master/lua_gui/image/circuit.png"/></p>
