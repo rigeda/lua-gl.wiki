@@ -7,6 +7,24 @@ Please remember to follow the GSoC 2020 timelines and submit your final applicat
 
 # Project Ideas
 ## Create Undo Redo functionality
+### Idea Tags
+New Feature
 ### Description
-### Knowledge Prerequisite
+
+### Mentor
+Deepak Rathore [dsrdeepak8 ( at gmail.com )]
+
+## Create a Schematic Editor
+### Idea Tags
+New Application, Sub-Organization
+### Description
+### Mentor
+Milind Gupta [milind.gupta ( at gmail.com )]
+
+## Create a Block Diagram Editor
+### Idea Tags
+New Application, Sub-Organization
+### Description
+### Mentor
+Deepak Rathore [dsrdeepak8 ( at gmail.com )]
 
