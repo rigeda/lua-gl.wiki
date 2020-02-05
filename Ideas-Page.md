@@ -3,3 +3,10 @@ This page was created for guidance of the students participating in [Google Summ
 # Project Proposal Guidelines
 Having some familiarity with [Lua](https://www.lua.org/) and [IUP Toolkit](https://www.tecgraf.puc-rio.br/iup/) is desirable. This project lists some ideas that we have decided would be most apt for Google Summer of Code development. If you have any of your own awesome ideas that you think would be a great fit for the project, discuss with us either on [gitter](https://gitter.im/Lua-GL) or send us an email at lua-gl-dev[AT]amved.com.
 
+Please remember to follow the GSoC 2020 timelines and submit your final application at the [Google Summer of Code homepage](https://summerofcode.withgoogle.com/)
+
+# Project Ideas
+## Create Undo Redo functionality
+### Description
+### Knowledge Prerequisite
+
